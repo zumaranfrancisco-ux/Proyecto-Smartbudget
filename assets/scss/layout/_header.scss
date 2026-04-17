@@ -1,0 +1,73 @@
+
+/*Para no perder el navbar que había creado con css, utilicé @layer para darle prioridad al css
+lo que me ahorra de crear nuevamente un navbar */
+
+@layer bootstrap, custom;
+
+@layer bootstrap{ 
+    @import url('/node_modules/bootstrap/dist/css/bootstrap.min.css');
+}
+
+
+    .nav {
+        display: flex;
+        flex-wrap: wrap; /* Permite que los elementos bajen si no hay espacio */
+        justify-content: space-between;
+        align-items: center;
+        background-color: rgb(0, 0, 0);
+        padding: clamp(10px, 2vw, 20px); /* Padding fluido según el ancho de pantalla */
+        gap: 20px;
+    }
+
+    .nav__logo {
+        height: clamp(50px, 8vw, 100px); /* El logo se encoge en pantallas pequeñas */
+        width: auto;
+    }
+
+    .nav__list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: clamp(10px, 3vw, 20px); /* Espaciado adaptable entre enlaces */
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        /* Quité width: 100% para que no empuje todo abajo en desktop */
+    }
+
+    .nav__list a {
+        font-family: 'Open Sans', sans-serif;
+        text-decoration: none;
+        color: rgb(255, 255, 255) !important;
+        font-size: clamp(1rem, 1.5vw, 1.25rem); /* Fuente fluida */
+        white-space: nowrap;
+    }
+
+    /* Media Query para móviles  */
+    @media (max-width: 768px) {
+        .nav {
+            flex-direction: column; /* Apila logo y lista verticalmente */
+            text-align: center;
+        }
+
+        .nav__list {
+            width: 100%;
+            flex-direction: column; /* Los enlaces también se apilan para mejor toque */
+            gap: 15px;
+        }
+
+        .nav__list a {
+            display: block;
+            padding: 10px; /* Mejora el área táctil (mínimo 44px recomendado) */
+        }
+    }
+
+
+
+
+
+
+
+
+

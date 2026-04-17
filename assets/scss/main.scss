@@ -1,0 +1,25 @@
+
+//Órdenes de prelación//
+
+
+//abstracts//
+@use './abstracts/mixins';
+@use './abstracts/variables';
+//vendors
+@use './vendors/bootstrap';
+
+// base
+@use './base/reset';
+@use './base/fonts';
+@use './base/elements';
+
+// layout
+@use './layout/header';
+@use './layout/grid';
+// components
+@use './components/carrousel';
+@use './components/buttons';
+@use './components/cards';
+// pages
+
+//themes

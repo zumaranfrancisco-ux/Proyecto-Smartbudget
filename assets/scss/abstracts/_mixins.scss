@@ -1,0 +1,30 @@
+/*Media Queries*/
+
+/*Pantallas pequeñas*/
+@media screen and (min-width:576px){
+    body
+    .container{max-width: 540px;}
+    
+}
+
+/*Pantallas medianas*/
+@media screen and (min-width:768px){
+    body
+    .container{max-width: 720px;}
+}
+
+/*Pantallas grandes*/
+@media screen and (max-width:992px) {
+    body
+    .container{max-width: 960px;}   
+}
+
+@media (max-width: 480px) {
+    .nav__button {
+        width: 100%;       /* Ocupa todo el ancho en celulares */
+        height: 60px;      /* Un poco más alto para facilitar el toque */
+        margin-top: 20px;
+    }
+}
+
+
